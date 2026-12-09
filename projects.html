@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- ============================================================
+     HEAD: page metadata and resources
+     This section is not visible on the page. It tells the browser
+     how to display the page, sets the browser-tab title, and loads
+     the stylesheet and the Phosphor icon library.
+     ============================================================ -->
+<head>
+  <!-- Character encoding so all text/symbols display correctly -->
+  <meta charset="UTF-8" />
+  <!-- Makes the page scale properly on phones and tablets (responsive design) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Text shown in the browser tab -->
+  <title>Projects – Multimedia Capstone Portfolio</title>
+
+  <!-- Links this page to its external stylesheet (all the visual styling) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Public+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  
+
+  <!-- Links the external stylesheet that styles this page -->
+  <link rel="stylesheet" href="css/projects.css" />
+
+
+  <!-- Loads the Phosphor icon font (used for arrow and star icons below) -->
+  <script defer src="https://unpkg.com/@phosphor-icons/web@2.1.2"></script>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       HEADER / DESKTOP NAVBAR
+       Fixed bar at the top of every page. Contains the site brand
+       (logo text linking home), the desktop navigation links, and
+       a hamburger button that only appears on small screens.
+       ============================================================ -->
+  <header>
+    <!-- Brand/logo text; clicking it returns to the home page -->
+    <a class="brand" href="index.html">Patrick<span>Hurley</span></a>
+    <!-- Main navigation links (hidden on mobile via CSS).
+         "active" marks the current page so it can be highlighted. -->
+    <nav class="desktop-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="multimedia.html">Multimedia</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <!-- Hamburger button (mobile only). Clicking it runs the
+         toggleMobileNav() JavaScript function to open/close the menu.
+         The empty <span> is drawn as the three hamburger lines by CSS. -->
+    <button class="mobile-toggle" aria-label="Open menu" onclick="toggleMobileNav()"><span></span></button>
+  </header>
+
+  <!-- ============================================================
+       MOBILE NAVIGATION DRAWER
+       A slide-in menu for phones/tablets. It sits off-screen until
+       JavaScript adds the "open" class. Each link also closes the
+       menu when tapped (onclick="toggleMobileNav()").
+       ============================================================ -->
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="index.html"      onclick="toggleMobileNav()">Home</a>
+    <a href="about.html"      onclick="toggleMobileNav()">About</a>
+    <a href="projects.html" class="active" onclick="toggleMobileNav()">Projects</a>
+    <a href="multimedia.html" onclick="toggleMobileNav()">Multimedia</a>
+    <a href="contact.html"    onclick="toggleMobileNav()">Contact</a>
+  </nav>
+
+  <!-- ============================================================
+       MAIN CONTENT
+       Everything between the header and footer. The inline
+       padding-top pushes content down so it isn't hidden behind
+       the 64px fixed header.
+       ============================================================ -->
+  <main class="page-main">
+
+    <!-- ------------------------------------------------------------
+         PAGE HERO
+         Large dark banner at the top of the page with a background
+         image, an "eyebrow" label, the page title, and a subtitle.
+         ------------------------------------------------------------ -->
+    <section class="page-hero hero-image">
+
+      <!-- Full-bleed background image for the hero. It is decorative,
+           so alt="" and aria-hidden="true" hide it from screen readers.
+           (Currently a placeholder image — swap in your own.) -->
+      <!-- Image: Digital Illustration made with Gemini AI using a prompt. Prompt: Create a digital illustration of a man sitting in a thinking position surrounded by sketches, music notes, movie strips and a glowing lightbulb. -->
+      <img
+        class="page-hero-media"
+        src="images/projects-hero.jpg"
+        alt="Digital illustration of a man sitting in a thinking position surrounded by sketches, music notes, movie strips and a glowing lightbulb." aria-hidden="true" />
+
+      <!-- Text that sits on top of the hero image -->
+      <div class="page-hero-content">
+        <!-- Small uppercase label above the heading -->
+        <span class="page-hero-eyebrow">My Work</span>
+        <!-- Main page heading -->
+        <h1>Projects</h1>
+        <!-- Short description of what this page shows -->
+        <p>Creative process, posters, midterm exam, and certifications.</p>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------
+         PROJECTS GRID
+         The main gallery of project cards. CSS Grid lays the cards
+         out in responsive columns. Each card has a thumbnail image,
+         a title, a description, and small "tech tag" pills.
+         ------------------------------------------------------------ -->
+    <section class="projects-section">
+      <div class="projects-grid" id="projectsGrid">
+
+        <!-- PROJECT CARD 1: Poster (design project).
+             "card-poster" makes the image fill the whole card with the
+             text overlaid at the bottom; "fade-up" animates it into
+             view as you scroll (see the script at the bottom). -->
+        <div class="project-card card-poster fade-up" data-category="design">
+          <!-- Thumbnail image area. loading="lazy" tells the browser to
+               wait to download the image until it's about to be seen. --> 
+          <!-- Image: Poster made in Canva using visual hierarchy. A mockup generated with Gemini AI to display the poster. -->
+          <div class="card-thumb thumb-image">
+            <img class="thumb-media" src="images/poster.jpg" alt="A Happy Paws Day Care poster with a dog smiling displayed in a building window." loading="lazy" />
+          </div>
+          <!-- Card text: title, description, and skill tags -->
+          <div class="card-body">
+            <h3> Dog Day Care Poster</h3>
+            <p>
+              A poster project designed to promote a dog day care called Happy Paws, using layout, white space, color contrast, typography, and visual hierarchy.
+            </p>
+            <!-- Small pill labels listing the skills/tools used -->
+            <div class="card-tags">
+              <span class="tech-tag">Visual Hierarchy</span>
+              <span class="tech-tag">Contrast</span>
+              <span class="tech-tag">Balance</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJECT CARD 2: Midterm Exam (HTML/CSS project) -->
+        <!-- Image: Poster made in Canva using visual design principles, color theory, and editing skills. Mockup generated with Gemini AI to display the poster.-->
+        <div class="project-card card-poster fade-up" data-category="multimedia">
+          <div class="card-thumb thumb-image">
+            <img class="thumb-media"
+                 src="images/midterm.jpg"
+                 alt="Outdoor display at the dog park advertising Scoops and Paws Truck Grand Opening Event offering free dog ice cream at Dukes Dog Park parking lot on October 11, 2026 from 10:00am to 1:00pm." loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3> A Creative Director Challenge</h3>
+            <p>
+              A multimedia project based on a scenario where a client needs a poster for their dog ice cream business. This project uses visual design principles, color theory, and editing skills from the first half of the semester.
+            </p>
+            <div class="card-tags">
+              <span class="tech-tag">Symmetry</span>
+              <span class="tech-tag">Color Harmony</span>
+              <span class="tech-tag">Emphasis</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------
+         CANVA CERTIFICATIONS
+         A row of three certificate cards. Each card shows the
+         certificate image, its name, the issuer, and a link that
+         opens the full-size certificate in a new tab.
+         To use your real certificates: export each one from Canva as
+         a PNG, save it in the images/ folder, and change both the
+         <img> src and the link href to the new file name.
+         ------------------------------------------------------------ -->
+    <section class="cert-section" id="certifications">
+      <div class="cert-inner">
+
+        <!-- Section heading -->
+        <div class="cert-header fade-up">
+          <span class="section-label">Certifications</span>
+          <h2>Canva Design School</h2>
+          <p>Certificates earned through Canva Design School.</p>
+        </div>
+
+        <!-- Grid of three certificate cards -->
+        <div class="cert-grid">
+
+          <!-- CERTIFICATE 1 -->
+          <article class="cert-card fade-up">
+            <!-- Clicking the image opens the full certificate -->
+            <!-- Image: Snapshot of the Canva Essentials certificate I obtained in Canva Design School. -->
+            <a class="cert-image" href="images/canva-cert-1.png" target="_blank" rel="noopener">
+              <img src="images/canva-cert-1.png" alt="Canva Essentials certificate" loading="lazy" />
+            </a>
+            <div class="cert-body">
+              <div class="cert-issuer"><i class="ph ph-certificate" aria-hidden="true"></i> Canva Design School</div>
+              <h3>Canva Essentials</h3>
+              <p class="cert-date">Completed: August 2026</p>
+              <a class="cert-link" href="images/canva-cert-1.png" target="_blank" rel="noopener">
+                View certificate <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- CERTIFICATE 2 -->
+          <!-- Image: Snapshot of the Meet Canva's Visual Suite certificate I obtained in Canva Design School. -->
+          <article class="cert-card fade-up">
+            <a class="cert-image" href="images/canva-cert-2.png" target="_blank" rel="noopener">
+              <img src="images/canva-cert-2.png" alt="Meet Canva's Visual Suite certificate" loading="lazy" />
+            </a>
+            <div class="cert-body">
+              <div class="cert-issuer"><i class="ph ph-certificate" aria-hidden="true"></i> Canva Design School</div>
+              <h3>Meet Canva's Visual Suite</h3>
+              <p class="cert-date">Completed: September 2026</p>
+              <a class="cert-link" href="images/canva-cert-2.png" target="_blank" rel="noopener">
+                View certificate <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- CERTIFICATE 3 -->
+          <!-- Image: Snapshot of the Create Scroll-Stopping Content certificate I obtained in Canva Design School. -->
+          <article class="cert-card fade-up">
+            <a class="cert-image" href="images/canva-cert-3.png" target="_blank" rel="noopener">
+              <img src="images/canva-cert-3.png" alt="Create Scroll-Stopping Content certificate" loading="lazy" />
+            </a>
+            <div class="cert-body">
+              <div class="cert-issuer"><i class="ph ph-certificate" aria-hidden="true"></i> Canva Design School</div>
+              <h3>Create Scroll-Stopping Content</h3>
+              <p class="cert-date">Completed: September 2026</p>
+              <a class="cert-link" href="images/canva-cert-3.png" target="_blank" rel="noopener">
+                View certificate <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------
+         FEATURED PROJECT
+         A spotlight section for one "best" project: a large image on
+         the left and text on the right (two-column grid on desktop,
+         stacked on mobile). Includes a badge, description, a bullet
+         list of outcomes, and a call-to-action button.
+         ------------------------------------------------------------ -->
+    <section class="featured-project">
+      <div class="featured-inner fade-up">
+
+        <!-- Left column: large screenshot/image of the project -->
+        <!-- Image: Generated with Gemini AI using a prompt. Prompt: I created a song using Suno AI, I created and edited a video, made images using AI, and designed posters. The song is called "When Ideas Come to Life (Into the Light)". Make an image that reflects this in an abstract, modern, or futuristic way in vibrant colors. -->
+        <div class="featured-visual">
+          <img src="images/hero-4.jpg" alt="Digital illustration of glowing screen holograms, soundwaves, fonts, music notes, and screens in vibrant colors.'" loading="lazy" />
+        </div>
+
+        <!-- Right column: text about the featured project -->
+        <div class="featured-text">
+          <!-- Small gradient badge with a star icon -->
+          <div class="featured-badge"><i class="ph-fill ph-star" aria-hidden="true"></i> Capstone Project</div>
+
+          <h2>Behind the scenes: Creative Process & Reflection.</h2>
+
+          <p>
+            The song created is about what we have learned during the semester.  I wanted to put into words all the things we learned and put it in a video as well to complement the song. The images created with the help of AI are a mix of things that I love: explosion of colors, happy scenes, and non existing places with a fantasy feel. The posters are designs for possible client scenarios using visual design principles to make the message not only attractive to the eye but effective as a message.  The part I consider the hardest during the process of creation is choosing from the original ideas, choosing what to keep and then discarding things that even though I like them they were making the project look too busy and confusing. 
+          </p>
+
+          <!-- Checkmark list of accomplishments (the ✓ comes from CSS) -->
+          <ul class="outcomes">
+            <li>Original song creation with Suno</li>
+            <li>Short video creation and edition</li>
+            <li>Original fantasy images creation </li>
+            <li>Designed posters and earned three Canva certificates</li>
+          </ul>
+
+          <!-- Button linking to the song, video, and images -->
+          <div class="featured-actions">
+            <a href="multimedia.html" class="btn-primary">Check the Multimedia <i class="ph ph-arrow-circle-right" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------
+         CALL-TO-ACTION (CTA) BAND
+         A strip near the bottom of the page inviting visitors to
+         view the Multimedia page, with a heading, short text, and
+         a button.
+         ------------------------------------------------------------ -->
+    <section class="cta-band">
+      <div class="cta-inner fade-up">
+        <div class="cta-text">
+          <h2>Do  you want to see my multimedia work?</h2>
+          <p>Listen to my Suno song, watch my video, and check the images I created this semester.</p>
+        </div>
+        <a href="multimedia.html" class="btn-primary">Explore Multimedia <i class="ph ph-arrow-circle-right" aria-hidden="true"></i></a>
+        
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       Simple black bar with the copyright line, shown on every page.
+       ============================================================ -->
+  <footer>
+    <p>© Patrick Hurley · ITE 170 · Multimedia Capstone · NOVA Alexandria</p>
+  </footer>
+
+  <!-- ============================================================
+       JAVASCRIPT
+       Two behaviors: (1) open/close the mobile menu, and
+       (2) fade elements in as they scroll into view.
+       ============================================================ -->
+  <script>
+
+    // Opens or closes the mobile navigation drawer.
+    // classList.toggle() adds the "open" class if it's missing and
+    // removes it if it's there — the CSS slides the menu in/out.
+    function toggleMobileNav() {
+      document.getElementById("mobileNav").classList.toggle("open");
+    }
+    // Closes the mobile menu when you click anywhere OUTSIDE it.
+    // "e.target" is the element that was clicked; if the click was not
+    // inside the menu or on the hamburger button, remove "open".
+    document.addEventListener("click", function(e) {
+      const nav = document.getElementById("mobileNav");
+      const toggle = document.querySelector(".mobile-toggle");
+      if (!nav.contains(e.target) && !toggle.contains(e.target)) nav.classList.remove("open");
+    });
+
+    // Scroll animation: an IntersectionObserver watches elements and
+    // reports when they scroll into the visible part of the screen.
+    const observer = new IntersectionObserver(
+      function(entries) {
+        entries.forEach(function(entry) {
+          // When an element becomes visible, add the "visible" class
+          // (which triggers the CSS fade/slide-up animation), then
+          // stop watching it so the animation only happens once.
+          if (entry.isIntersecting) { entry.target.classList.add("visible"); observer.unobserve(entry.target); }
+        });
+      },
+      // threshold: 0.08 = fire when 8% of the element is visible.
+      // rootMargin shrinks the bottom edge by 40px so elements must
+      // scroll a little further into view before animating.
+      { threshold: 0.08, rootMargin: "0px 0px -40px 0px" }
+    );
+    // Find every element with the "fade-up" class and start watching it.
+    document.querySelectorAll(".fade-up").forEach(function(el) { observer.observe(el); });
+  </script>
+
+</body>
+</html>

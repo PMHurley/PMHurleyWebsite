@@ -1,0 +1,133 @@
+=== CITATIONS ===
+Keep this file in your capstone folder. Add to it as you go.
+If you borrowed it, cite it. If AI made it, cite it. Not sure? Cite it.
+
+
+File: images/about-hero.jpg
+Tool: MAYA
+Used in: Maya was used to create the 3D model for the wine glass and fork with the background sunset used for the top of the About page.
+
+File: images/projects-hero.jpg
+Tool: MAYA
+Used in: Maya was used to create the 3D model of dice used for the top part of the project page.
+
+AI-ASSISTED CODE
+----------------
+Tool: Gemini. Google. (2026). 
+Prompt: I am building a website, but I want to check if this is readable and follows the contrast rule 4.5:1. Please check.
+Used in: Adjusting the background on the homepage slideshow so the text is readable and meets the 4.5:1 contrast rule.
+Changes: What it changed in the code was the rgba from rgba(255,255,255,.5) to rgba(255,255,255,.65). Increasing the alpha by .15 in the rgba to made light background more opaque, improving the contrast against the slideshow images to achieve 4.5:1 text contrast ratio. I also made a change in the .slide-text p- by changing the color rom rgba (255,255,255,0.7) to color: #ffffff.
+
+Tool: Gemini, Google. (2026). 
+Prompt: The header in my home page looks like it is in bold, but in the about page looks like if it is plain. Where in the code I need to do the change so they look the same thickness.
+Used in: I used in the about.css to change the header and look the same thickness as the home page. 
+Changes: I changed the font-weight from 700 to 800, font-size from 1rem to 1.05 and the letter-spacing from .02 to -.01em and added a font-weight of 500 in the desktop-nav to match the Home page.
+
+Tool: Removebg
+Used in: Removebg was used to remove the background from the headshot picture for the about.html.
+
+Tool: Gemini, Google. (2026). 
+Prompt: Do the pictures passes the 4.5:1 contrast rule with the text included?
+Used in: I changed one of the values in the background rgba from .70 to .95 and added also a rgba(1, 1, 103, 0.95) to darken the background in the section Poster+Project. The white text was hard to read and needed more contrast, so the value in the rgba was changed to pass the contrast ratio for better readability.
+
+Tool: Gemini, Google. (2026).
+Prompt: What I need to add to my code so I can add my instagram link.
+
+Tool: Gemini, Google. (2026).
+Prompt: I am checking how my website looks on a phone but the pictures from the homepage look different why?
+Used to: Adjust mobile CSS (the object position) in the Home page slide show so the kids in Slide 2 and the pegasus in Slide 3 are slightly shifted to the right on phones so they are in frame.
+
+Tool: Gemini, Google. (2026).
+Prompt: How do I change this text so it looks the same in phones?
+Used to :On phones (480px and under) let the label shrink. Contents go to the next line and force short lines like Fall 2026 onto its own line so all rows match. 
+
+AI-GENERATED MEDIA
+------------------
+File: hero-1.jpg
+Tool: Gemini
+Prompt: Make an image 1600 x 900 of a futuristic enchanted city with neon light and flying cars.
+
+File: hero-2.jpg
+Tool: Adobe Firefly
+Prompt: Cyberpunk neon style. A close-up shot of a pair of transparent red-frame glasses resting on the sand at a beach. Through the clean lenses of the glasses there is a view of a beach with four silhouettes of children running to a futuristic city. In the background, a purple colored transparent moon.  Above the city is a transparent rainbow in pastel colors across the futuristic sky. Dark sky background, surreal lighting. 
+
+File: hero-3.jpg
+Tool: Gemini
+Prompt: Make an image of a beautiful futuristic castle in the desert with a lake nearby and a white glowing pegasus drinking water with his wings spread.
+
+File: hero-4.jpg
+Tool: Gemini
+Prompt:  I created a song using Suno AI, I created and edited a video, made images using AI, and designed posters. The song is called "When Ideas Come to Life (Into the Light)". Make an image that reflects this in an abstract, modern, or futuristic way in vibrant colors.
+
+File: gallery-1.jpg
+Tool: ChatGPT
+Prompt: A realistic picture of a close-up human eye with the outer space nebula as color and texture of the iris. In the background a massive explosion of Holi powders in vibrant colors in shades of oranges, blues, yellow, turquoise, green and red. 
+
+File: gallery-3.jpg
+Tool: Gemini
+Prompt: Can you make an ice cream truck? An eye-catching image of a
+real truck for an ice cream business for dogs that is already decorated so people recognize it on the street.
+
+File: gallery-4.jpg
+Tool: Adobe Firefly
+Prompt: Cyberpunk neon style. A close-up shot of a pair of transparent red-frame glasses resting on the sand at a beach. Through the clean lenses of the glasses there is a view of a beach with four silhouettes of children running to a futuristic city. In the background, a purple colored transparent moon.  Above the city is a transparent rainbow in pastel colors across the futuristic sky. Dark sky background, surreal lighting. 
+
+File: gallery-5.jpg
+Tool: ChatGPT
+Prompt: A fantasy picture of a Pomeranian dog’s face in an enchanted forest at dawn. The dog is a mystical creature. The fur is multicolored in vibrant colors that glow in the dark. The eyes are purple and turquoise. The Pomeranian dog is wearing stylish sunglasses on top of  his head. 
+
+File: multimedia-hero.jpg
+Tool: Gemini
+Prompt: Make an illustration of a conductor's (maestro) hand swinging a baton with projection of light controlling the flow of creativity to music, video, and images in vibrant glowing colors .
+
+File: midterm.jpg
+Tool: Gemini
+Prompt: Place this poster in a display mockup on the sidewalk close to the dog park, so people know about the dog ice cream event.
+
+File: poster.jpg
+Tool: Gemini
+Prompt: Put this poster in an outdoor window display of a building and make sure to show a lot sidewalk in the foreground.
+
+File: projects-hero.jpg
+Tool: Gemini
+Prompt: Make an image of a abstract figure of a man like if he is thinking in vibrant colors; add some sketches, film strips, a lightbulb like you got ideas for creative process.
+
+File: song-cover.jpg
+Tool: Gemini
+Prompt: Make an image for a song covert art. The song is called Just You and Me. I was thinking a man's hand placing a diamond ring on a woman's hand. Picture in black and white. Make the illustration 400 by 400.
+
+File: contact-hero.jpg
+Tool: Gemini
+Prompt: Make an image that is creative, modern, with neon colors and splash bright colors about contact and getting in touch to use creativity and work together.
+
+File: my-video.mp3
+Tool: Canva - stock video clips- footage elements were used from Canva Elements library to produce and edit the final video version by Patrick Hurley in Canva. Used under the Canva Content License.
+
+File: midterm.jpg
+Tool: Canva - Mockup/Outdoor
+
+File: feature-design.jpg
+Tool: Canva - Mockup/ Outdoor
+
+File: feature-song.jpg
+Tool: Canva - Mockups/ Apparel
+Tool: Canva - Mockups/ Outdoor
+
+MEDIA SOURCES
+-------------
+What it is: Audio /Melody for Song "When Ideas Come to Life"
+  File: When ideas Come to Life.mp3
+  Source: Suno AI
+  URL: https://suno.com/create?signup_source=splashpage&referrer=%2F&pre_signup_origin=https%3A%2F%2Fsuno.com&pre_signup_external_referrer=https%3A%2F%2Fwww.google.com%2F&redirected_from=signin
+  License: Suno Free Tier (Non Commercial /Attribution Required)
+
+Font
+  Name: Inter
+  Source:   Google Fonts
+  URL:  https://fonts.google.com/selection?query=inter&preview.script=Latn
+  License:  SIL Open Font License
+
+Icon set
+  Source:   Phosphor Icons
+  URL:      https://phosphoricons.com
+  License:  MIT
