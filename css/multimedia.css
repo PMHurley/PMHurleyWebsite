@@ -1,5 +1,5 @@
 /* ==========================================================================
-   multimedia.css — Stylesheet for the Multimedia page of my portfolio site
+   multimedia.css — Stylesheets for the Multimedia page of my portfolio site
    (ITE 170). Controls the layout, colors, animations, and responsive
    behavior for the header/nav, hero banner, video/photo/audio galleries,
    tools grid, call-to-action band, footer, and the photo lightbox.
@@ -14,7 +14,6 @@
         across every page. */  
     :root {
       --purple: #0326b5;                              /* brand purple */
-;
       --blue:   #001df7;
       --accent: #0326b5;        /* main accent color (same as purple) */
       --accent-dark: #6d3eb4;   /* darker accent for hover states */
@@ -627,8 +626,20 @@
       .mobile-toggle { display:flex; }
       .photo-columns { column-count:2; }
       .cta-inner { flex-direction:column; text-align:center; }
-    }
+    
+    /*This is to wrap the text in the lightbox captions on phones and tablets. Lines of code with help of Gemini. */
     /* Phones (600px or less): single photo column and a tighter hero */
+    .lightbox-caption{
+      white-space: normal;
+      width: max-content;
+      max-width: calc(100vw - 32px);
+      text-align: center;
+      line-height: 1.4;
+      border-radius: 16px;
+      background: rgba(0,0,0,.75);
+    }
+  }
+
     @media(max-width:600px){
       .photo-columns { column-count:1; }
       .page-hero { padding:100px 16px 60px; }
