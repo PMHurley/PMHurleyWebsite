@@ -621,14 +621,15 @@
     /* Tablets and smaller (900px or less): swap the desktop nav for the
        hamburger button, drop the photo gallery to 2 columns, and stack
        the CTA text/button vertically */
+    /* Phones (600px or less): single photo column and a tighter hero */
     @media(max-width:900px){
       .desktop-nav { display:none; }
       .mobile-toggle { display:flex; }
       .photo-columns { column-count:2; }
       .cta-inner { flex-direction:column; text-align:center; }
     
-    /*This is to wrap the text in the lightbox captions on phones and tablets. Lines of code with help of Gemini. */
-    /* Phones (600px or less): single photo column and a tighter hero */
+    /*This is to wrap the text in the lightbox captions on phones and tablets. Lines of code with help of Gemini. Prompt: How do i change in the code so the text is not cut off. When I flip the phone you can read it but when it is horizontal the text is cut.*/
+    
     .lightbox-caption{
       white-space: normal;
       width: max-content;
